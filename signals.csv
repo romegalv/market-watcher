@@ -280,3 +280,4 @@ ts_utc,source,kind,asset,detail,price_at_signal,ref
 2026-11-24T06:22:52Z,price,relative_move,SPY,"moved up 3.67%, 3.2x its typical day of 1.16% (threshold 2.0x)",722.289978,
 2026-12-01T06:07:54Z,price,relative_move,GOOGL,"moved up 6.96%, 3.0x its typical day of 2.30% (threshold 2.5x)",295.160004,
 2026-12-04T01:13:44Z,price,pct_move,BTC,moved down 9.98% (threshold 4.0%),53258.000000,
+2026-12-04T21:36:12Z,price,pct_move,BTC,moved down 10.76% (threshold 4.0%),48079.000000,

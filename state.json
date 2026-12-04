@@ -1,6 +1,6 @@
 {
   "last_alert": {
-    "BTC:0": "2026-11-21T08:48:47Z",
+    "BTC:0": "2026-12-04T01:13:44Z",
     "GOOGL:0": "2026-12-01T06:07:53Z",
     "HOOD:0": "2026-11-23T02:36:26Z",
     "INFQ:0": "2026-11-21T21:46:43Z",
@@ -14,35 +14,35 @@
   "volatility": {
     "GOOGL": {
       "avg_abs_move": 2.36994335520928,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "HOOD": {
       "avg_abs_move": 3.626805929678023,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "INFQ": {
       "avg_abs_move": 6.210739029542228,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "MRNA": {
       "avg_abs_move": 4.620733614556264,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "NBIS": {
       "avg_abs_move": 7.902860276620932,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "REMX": {
       "avg_abs_move": 2.7455615563067637,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "SPY": {
       "avg_abs_move": 1.1784938890916654,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     },
     "USAR": {
       "avg_abs_move": 5.857139594547752,
-      "computed": "2026-12-03"
+      "computed": "2026-12-04"
     }
   }
 }

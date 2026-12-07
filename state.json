@@ -14,35 +14,35 @@
   "volatility": {
     "GOOGL": {
       "avg_abs_move": 2.2840512800057837,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "HOOD": {
       "avg_abs_move": 3.61223104975094,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "INFQ": {
       "avg_abs_move": 6.434070176513106,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "MRNA": {
       "avg_abs_move": 4.172363499675998,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "NBIS": {
       "avg_abs_move": 8.45091929506266,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "REMX": {
       "avg_abs_move": 2.7785802445115886,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "SPY": {
       "avg_abs_move": 1.1731161389850813,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     },
     "USAR": {
       "avg_abs_move": 5.866804716304018,
-      "computed": "2026-12-06"
+      "computed": "2026-12-07"
     }
   }
 }

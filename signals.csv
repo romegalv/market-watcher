@@ -285,3 +285,4 @@ ts_utc,source,kind,asset,detail,price_at_signal,ref
 2026-12-05T19:31:39Z,price,pct_move,BTC,moved down 12.55% (threshold 4.0%),43208.000000,
 2026-12-06T17:29:14Z,price,pct_move,BTC,moved up 5.11% (threshold 4.0%),46568.000000,
 2026-12-06T23:32:52Z,price,pct_move,BTC,moved up 8.79% (threshold 4.0%),46397.000000,
+2026-12-09T13:45:12Z,price,pct_move,BTC,moved up 4.61% (threshold 4.0%),49837.000000,

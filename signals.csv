@@ -290,3 +290,5 @@ ts_utc,source,kind,asset,detail,price_at_signal,ref
 2026-12-10T20:11:00Z,price,pct_move,BTC,moved down 4.99% (threshold 4.0%),47592.000000,
 2026-12-15T07:58:11Z,price,relative_move,USAR,"moved down 16.25%, 2.5x its typical day of 6.45% (threshold 2.5x)",5.410000,
 2026-12-15T07:58:11Z,price,pct_move,BTC,moved down 6.57% (threshold 4.0%),44181.000000,
+2026-12-17T15:26:14Z,price,relative_move,MRNA,"moved up 22.70%, 5.4x its typical day of 4.23% (threshold 2.5x)",271.285004,
+2026-12-17T15:26:14Z,price,pct_move,BTC,moved up 5.36% (threshold 4.0%),45344.000000,

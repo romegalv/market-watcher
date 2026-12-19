@@ -299,3 +299,4 @@ ts_utc,source,kind,asset,detail,price_at_signal,ref
 2026-12-18T08:22:13Z,price,relative_move,HOOD,"moved up 10.92%, 2.9x its typical day of 3.72% (threshold 2.5x)",72.430000,
 2026-12-18T08:22:13Z,price,relative_move,SPY,"moved up 3.07%, 2.4x its typical day of 1.27% (threshold 2.0x)",719.140015,
 2026-12-19T02:00:24Z,price,pct_move,BTC,moved up 4.02% (threshold 4.0%),46996.000000,
+2026-12-19T13:36:09Z,price,pct_move,BTC,moved up 7.43% (threshold 4.0%),47167.000000,

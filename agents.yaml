@@ -28,7 +28,8 @@ risk:
 agents:
 
   - name: Momentum
-    enabled: true
+    # Benched Dec 21: 7 wins in 22 calls, -16.5%. Record kept.
+    enabled: false
     instructions: |
       You trade continuation. You look for stocks making an unusually large
       move relative to their own typical day (the "x typical" figure) and bet
@@ -65,3 +66,49 @@ agents:
       using the recent trend and any news. After a report you judge whether
       the reaction went far enough. Set max_days so the call covers the report.
       If no stock has earnings in the window, propose nothing.
+
+  # ---- free agents: no model call, cost nothing ------------------------------
+
+  - name: Filings
+    kind: filings
+    enabled: true
+    # Trades the direction of any SEC 8-K the news scanner scored this high.
+    min_score: 70
+    target_pct: 8
+    stop_pct: 5
+    max_days: 5
+
+  # Random controls. Each picks a random stock and a coin-flip direction every
+  # day, with target/stop/days copied from a real AI call. On the Friday
+  # scoreboard, compare every agent with the ALL RANDOM row: an agent that
+  # can't beat it has no edge, however good its own numbers look.
+  - name: Random-01
+    kind: random
+    enabled: true
+  - name: Random-02
+    kind: random
+    enabled: true
+  - name: Random-03
+    kind: random
+    enabled: true
+  - name: Random-04
+    kind: random
+    enabled: true
+  - name: Random-05
+    kind: random
+    enabled: true
+  - name: Random-06
+    kind: random
+    enabled: true
+  - name: Random-07
+    kind: random
+    enabled: true
+  - name: Random-08
+    kind: random
+    enabled: true
+  - name: Random-09
+    kind: random
+    enabled: true
+  - name: Random-10
+    kind: random
+    enabled: true

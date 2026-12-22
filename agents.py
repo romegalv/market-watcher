@@ -20,6 +20,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import random
 import re
 import uuid
 from datetime import datetime, timedelta, timezone
@@ -360,6 +361,55 @@ def check(idea: dict, agent: str, universe: dict, ledger: list[dict], risk: dict
     return None
 
 
+# --------------------------------------------------------------------------
+# agent kinds that cost nothing (no model call)
+#
+#   kind: ai       (default) asks the model, as above
+#   kind: random   a control: random ticker, random direction, and a target /
+#                  stop / holding period copied from a real AI call. If the
+#                  real agents can't beat these, their records are luck.
+#   kind: filings  a fixed rule: trade the direction of any SEC 8-K the news
+#                  scanner scored at or above min_score.
+# --------------------------------------------------------------------------
+
+def random_ideas(agent: dict, universe: dict, ledger: list[dict], today: str) -> list[dict]:
+    # Seeded by name and date, so a re-run on the same day makes the same call.
+    rng = random.Random(f"{agent['name']}-{today}")
+    real = [r for r in ledger if r.get("agent") and not r["agent"].startswith("Random")]
+    if real:
+        model = rng.choice(real)
+        target, stop, days = float(model["target_pct"]), float(model["stop_pct"]), int(model["max_days"])
+    else:
+        target, stop, days = 6.0, 4.0, 4
+    ticker = rng.choice(sorted(universe))
+    direction = rng.choice(["up", "down"])
+    return [{"ticker": ticker, "direction": direction, "target_pct": target,
+             "stop_pct": stop, "max_days": days, "confidence": "random",
+             "reasoning": "Random control: coin-flip direction, settings copied from a real call."}]
+
+
+def filings_ideas(agent: dict, universe: dict, ledger: list[dict]) -> list[dict]:
+    min_score = int(agent.get("min_score", 70))
+    already = {r["ticker"] for r in ledger if r["agent"] == agent["name"]
+               and r.get("entry_ts", "") >= iso(now_utc() - timedelta(days=7))}
+    ideas = []
+    for item in news_items(days=3):
+        if (item.get("source") != "sec-8k" or item["score"] < min_score
+                or item.get("direction") not in ("up", "down")):
+            continue
+        ticker = item["ticker"]
+        if ticker not in universe or ticker in already:
+            continue
+        already.add(ticker)
+        ideas.append({"ticker": ticker, "direction": item["direction"],
+                      "target_pct": agent.get("target_pct", 8),
+                      "stop_pct": agent.get("stop_pct", 5),
+                      "max_days": agent.get("max_days", 5), "confidence": "rule",
+                      "reasoning": f"Filing scored {item['score']}: "
+                                   f"{sanitize(item.get('headline', ''))[:150]}"})
+    return ideas
+
+
 def make_picks(agents_cfg: dict, ledger: list[dict], test: bool) -> list[dict]:
     risk = agents_cfg["risk"]
     print("== building market data ==")
@@ -369,15 +419,24 @@ def make_picks(agents_cfg: dict, ledger: list[dict], test: bool) -> list[dict]:
         return []
     spy = equity_price("SPY")
     now = iso(now_utc())
+    today = datetime.now(ET).date().isoformat()
     new_rows, lines, rejected = [], [], []
+    random_logged = 0
 
     for agent in agents_cfg.get("agents") or []:
         if not agent.get("enabled", True):
             continue
         name = agent["name"]
-        print(f"== asking {name} ==")
-        ideas = ask_agent(agent, market_text)[: int(risk["max_ideas_per_agent_per_day"])]
-        if not ideas:
+        kind = agent.get("kind", "ai")
+        print(f"== asking {name} ({kind}) ==")
+        if kind == "random":
+            ideas = random_ideas(agent, universe, ledger + new_rows, today)
+        elif kind == "filings":
+            ideas = filings_ideas(agent, universe, ledger + new_rows)
+        else:
+            ideas = ask_agent(agent, market_text)
+        ideas = ideas[: int(risk["max_ideas_per_agent_per_day"])]
+        if not ideas and kind != "random":
             lines.append(f"**{name}**: no calls today")
         for idea in ideas:
             reason = check(idea, name, universe, ledger + new_rows, risk)
@@ -397,6 +456,10 @@ def make_picks(agents_cfg: dict, ledger: list[dict], test: bool) -> list[dict]:
                 "reasoning": sanitize(str(idea.get("reasoning", "")))[:200],
             }
             new_rows.append(row)
+            if kind == "random":
+                # Ten coin-flip calls a day would bury the real ones in Discord.
+                random_logged += 1
+                continue
             arrow = "UP" if row["direction"] == "up" else "DOWN"
             lines.append(
                 f"**{name}**: {ticker} {arrow} from ${universe[ticker]['price']} | "
@@ -407,6 +470,8 @@ def make_picks(agents_cfg: dict, ledger: list[dict], test: bool) -> list[dict]:
     header = ("**TEST RUN: not recorded**" if test else
               f"**Agent desk: {datetime.now(ET):%a %b %d}** (paper calls, not trades)")
     body = [header, ""] + lines
+    if random_logged:
+        body.append(f"_Random controls: {random_logged} coin-flip calls logged for comparison._")
     if rejected:
         body += ["", "_Risk check rejected:_"] + [f"- {r}" for r in rejected]
     post("\n".join(body))
@@ -481,9 +546,18 @@ def grade(ledger: list[dict]) -> int:
 def scoreboard(ledger: list[dict], agents_cfg: dict) -> None:
     lines = [f"**Agent scoreboard: week of {datetime.now(ET):%b %d}**", "```",
              f"{'agent':<11}{'closed':>7}{'W-L-E':>9}{'win%':>6}{'avg':>8}{'SPY':>8}{'open':>6}"]
-    for agent in agents_cfg.get("agents") or []:
-        name = agent["name"]
-        rows = [r for r in ledger if r["agent"] == name]
+    controls = {a["name"] for a in agents_cfg.get("agents") or [] if a.get("kind") == "random"}
+    groups = [
+        ("ALL REAL", [r for r in ledger if r["agent"] not in controls]),
+        ("ALL RANDOM", [r for r in ledger if r["agent"] in controls]),
+    ]
+    entries = [(a["name"], [r for r in ledger if r["agent"] == a["name"]])
+               for a in agents_cfg.get("agents") or [] if a.get("kind") != "random"]
+    entries += [("", [])] + groups
+    for name, rows in entries:
+        if not name:
+            lines.append("-" * 55)
+            continue
         done = [r for r in rows if r["status"] != "open"]
         w = sum(r["status"] == "win" for r in done)
         l = sum(r["status"] == "loss" for r in done)
@@ -497,7 +571,8 @@ def scoreboard(ledger: list[dict], agents_cfg: dict) -> None:
                      f"{len(rows) - len(done):>6}")
     lines += ["```",
               "_avg = average return per closed call. SPY = what just holding SPY did "
-              "over the same windows. Under 30 closed calls, an agent's record is mostly luck._"]
+              "over the same windows. Under 30 closed calls, an agent's record is mostly luck. "
+              "ALL RANDOM is the coin-flip benchmark: an agent that can't beat it has no edge._"]
     post("\n".join(lines))
 
 

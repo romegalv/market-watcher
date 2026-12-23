@@ -74,6 +74,6 @@ caac3555,Random-03,GOOGL,up,random,2026-12-23T15:07:31Z,289.0700,6.0,3.5,4,open,
 b272f0e5,Random-05,SPY,up,random,2026-12-23T15:07:31Z,730.3000,6.0,4.0,4,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
 6835c98a,Random-06,MRNA,down,random,2026-12-23T15:07:31Z,240.9200,8.0,5.0,3,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
 7f402ec7,Random-07,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,6.0,4.0,3,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
-e175dca6,Random-08,MRNA,down,random,2026-12-23T15:07:31Z,240.9200,6.0,4.0,5,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
+e175dca6,Random-08,MRNA,down,random,2026-12-23T15:07:31Z,240.9200,6.0,4.0,5,loss,2026-12-23T19:00:00Z,250.5568,-4.00,730.3000,732.6600,0.32,"Random control: coin-flip direction, settings copied from a real call."
 c8d623fa,Random-09,INFQ,down,random,2026-12-23T15:07:31Z,9.2900,8.0,5.0,4,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
 d0b326be,Random-10,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,8.0,5.0,10,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."

@@ -68,7 +68,7 @@ d7581c94,Random-02,USAR,down,random,2026-12-22T15:07:29Z,5.6400,8.0,5.0,10,loss,
 fd33b057,News,NVDA,down,high,2026-12-23T15:07:31Z,136.0400,8.0,4.0,10,open,,,,730.3000,,,S&P Global credit rating cut (score 72) on export-control violation concerns is a material negative catalyst; stock up +14.1% in 5d suggests rally has not priced in regulatory/compliance risk yet.
 b24f2d8a,Contrarian,USAR,down,medium,2026-12-23T15:07:31Z,6.4900,8.0,5.0,3,open,,,,730.3000,,,Extreme single-day spike of +16.61% (2.6x typical volatility) with no announced catalyst and negative 20d momentum; classic overextension setup for partial snap-back.
 04080b19,Random-01,NBIS,down,random,2026-12-23T15:07:31Z,93.0100,6.0,4.0,8,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
-190daae9,Random-02,USAR,down,random,2026-12-23T15:07:31Z,6.4900,6.0,4.0,3,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
+190daae9,Random-02,USAR,down,random,2026-12-23T15:07:31Z,6.4900,6.0,4.0,3,loss,2026-12-23T16:30:00Z,6.7496,-4.00,730.3000,729.7658,-0.07,"Random control: coin-flip direction, settings copied from a real call."
 caac3555,Random-03,GOOGL,up,random,2026-12-23T15:07:31Z,289.0700,6.0,3.5,4,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
 35f03342,Random-04,REMX,up,random,2026-12-23T15:07:31Z,48.3000,8.0,5.0,3,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
 b272f0e5,Random-05,SPY,up,random,2026-12-23T15:07:31Z,730.3000,6.0,4.0,4,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."

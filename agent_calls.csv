@@ -89,4 +89,4 @@ ae8d4e12,Random-06,INFQ,up,random,2026-12-24T15:07:37Z,9.5200,8.0,5.0,4,open,,,,
 d409577f,Random-07,GOOGL,up,random,2026-12-24T15:07:37Z,292.4900,3.0,2.5,5,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
 0e8334e3,Random-08,INFQ,down,random,2026-12-24T15:07:37Z,9.5200,6.0,4.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
 2234ca6c,Random-09,SPY,down,random,2026-12-24T15:07:37Z,739.6100,8.0,5.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
-c1e0fbc6,Random-10,USAR,down,random,2026-12-24T15:07:37Z,5.6500,8.0,4.0,8,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+c1e0fbc6,Random-10,USAR,down,random,2026-12-24T15:07:37Z,5.6500,8.0,4.0,8,loss,2026-12-24T16:00:00Z,5.8760,-4.00,739.6100,739.7040,0.01,"Random control: coin-flip direction, settings copied from a real call."

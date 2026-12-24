@@ -76,4 +76,17 @@ b272f0e5,Random-05,SPY,up,random,2026-12-23T15:07:31Z,730.3000,6.0,4.0,4,open,,,
 7f402ec7,Random-07,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,6.0,4.0,3,loss,2026-12-24T14:30:00Z,141.4816,-4.00,730.3000,737.6500,1.01,"Random control: coin-flip direction, settings copied from a real call."
 e175dca6,Random-08,MRNA,down,random,2026-12-23T15:07:31Z,240.9200,6.0,4.0,5,loss,2026-12-23T19:00:00Z,250.5568,-4.00,730.3000,732.6600,0.32,"Random control: coin-flip direction, settings copied from a real call."
 c8d623fa,Random-09,INFQ,down,random,2026-12-23T15:07:31Z,9.2900,8.0,5.0,4,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
-d0b326be,Random-10,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,8.0,5.0,10,open,,,,730.3000,,,"Random control: coin-flip direction, settings copied from a real call."
+d0b326be,Random-10,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,8.0,5.0,10,loss,2026-12-24T14:30:00Z,142.8420,-5.00,730.3000,738.7850,1.16,"Random control: coin-flip direction, settings copied from a real call."
+2c692503,News,NVDA,down,high,2026-12-24T15:07:37Z,142.6600,6.0,3.0,10,open,,,,739.6100,,,S&P credit rating cut (score 72) on export-control violation concerns is a material catalyst; stock up only +1.26% today (0.3x typical volatility) suggests underreaction to serious credit/compliance r
+7ee750f6,Contrarian,USAR,down,medium,2026-12-24T15:07:37Z,5.6500,8.0,5.0,8,open,,,,739.6100,,,5-day surge of +14.24% on a +21.27% spike (3.3x typical) with no identifiable catalyst; classic overextension setup for a snap-back.
+46e93ad1,Contrarian,INFQ,down,medium,2026-12-24T15:07:37Z,9.5200,6.0,4.0,10,open,,,,739.6100,,,20-day explosion of +46.61% on tiny float with today's +4.1% move (0.7x typical) lacking any news; stretched valuation begging for reversion.
+9591d9d7,Random-01,SPY,up,random,2026-12-24T15:07:37Z,739.6100,6.0,4.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+96528d0b,Random-02,NBIS,down,random,2026-12-24T15:07:37Z,96.1500,8.0,5.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+15235036,Random-03,HOOD,down,random,2026-12-24T15:07:37Z,76.5800,8.0,5.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+332454c3,Random-04,NBIS,up,random,2026-12-24T15:07:37Z,96.1500,8.0,5.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+8aa063f0,Random-05,REMX,up,random,2026-12-24T15:07:37Z,46.9700,8.0,5.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+ae8d4e12,Random-06,INFQ,up,random,2026-12-24T15:07:37Z,9.5200,8.0,5.0,4,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+d409577f,Random-07,GOOGL,up,random,2026-12-24T15:07:37Z,292.4900,3.0,2.5,5,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+0e8334e3,Random-08,INFQ,down,random,2026-12-24T15:07:37Z,9.5200,6.0,4.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+2234ca6c,Random-09,SPY,down,random,2026-12-24T15:07:37Z,739.6100,8.0,5.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+c1e0fbc6,Random-10,USAR,down,random,2026-12-24T15:07:37Z,5.6500,8.0,4.0,8,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."

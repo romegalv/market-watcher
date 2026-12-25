@@ -304,3 +304,4 @@ ts_utc,source,kind,asset,detail,price_at_signal,ref
 2026-12-23T16:34:24Z,price,relative_move,USAR,"moved up 21.27%, 3.3x its typical day of 6.40% (threshold 2.5x)",6.755000,
 2026-12-24T15:17:12Z,price,pct_move,BTC,moved up 7.31% (threshold 4.0%),49794.000000,
 2026-12-25T00:47:07Z,price,pct_move,BTC,moved up 4.85% (threshold 4.0%),49270.000000,
+2026-12-25T07:04:18Z,price,pct_move,BTC,moved up 4.27% (threshold 4.0%),49682.000000,

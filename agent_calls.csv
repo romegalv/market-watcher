@@ -94,7 +94,7 @@ f1f85a45,Random-01,HOOD,down,random,2026-12-28T15:07:32Z,74.6900,5.0,3.0,4,open,
 eb2548cf,Random-02,SPY,down,random,2026-12-28T15:07:32Z,735.9900,4.0,3.0,4,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
 d4f2e6fa,Random-03,USAR,down,random,2026-12-28T15:07:32Z,6.5500,6.0,4.0,8,loss,2026-12-28T17:00:00Z,6.8120,-4.00,735.9900,737.3800,0.19,"Random control: coin-flip direction, settings copied from a real call."
 4f4c9b21,Random-04,INFQ,up,random,2026-12-28T15:07:32Z,8.9800,8.0,5.0,10,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
-019bbc42,Random-05,USAR,up,random,2026-12-28T15:07:32Z,6.5500,8.0,5.0,3,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
+019bbc42,Random-05,USAR,up,random,2026-12-28T15:07:32Z,6.5500,8.0,5.0,3,win,2026-12-28T19:00:00Z,7.0740,8.00,735.9900,738.7100,0.37,"Random control: coin-flip direction, settings copied from a real call."
 753489e6,Random-06,HOOD,down,random,2026-12-28T15:07:32Z,74.6900,8.0,5.0,4,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
 c2ae2ad1,Random-07,USAR,up,random,2026-12-28T15:07:32Z,6.5500,6.0,4.0,3,win,2026-12-28T17:00:00Z,6.9430,6.00,735.9900,737.3800,0.19,"Random control: coin-flip direction, settings copied from a real call."
 0b18e0ac,Random-08,SPY,up,random,2026-12-28T15:07:32Z,735.9900,6.0,4.0,8,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."

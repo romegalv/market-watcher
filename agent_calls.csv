@@ -100,7 +100,7 @@ c2ae2ad1,Random-07,USAR,up,random,2026-12-28T15:07:32Z,6.5500,6.0,4.0,3,win,2026
 0b18e0ac,Random-08,SPY,up,random,2026-12-28T15:07:32Z,735.9900,6.0,4.0,8,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
 5294a673,Random-10,GOOGL,down,random,2026-12-28T15:07:32Z,288.1300,3.5,2.0,4,open,,,,735.9900,,,"Random control: coin-flip direction, settings copied from a real call."
 7338b4c7,Contrarian,USAR,down,medium,2026-12-29T15:07:34Z,7.8400,8.0,6.0,3,win,2026-12-29T16:00:00Z,7.2128,8.00,738.0000,736.5800,-0.19,USAR up 12.25% today (2.0x typical) on 50.67% 5-day run with no visible catalyst; classic overextension setup for partial snap-back.
-90aca510,Contrarian,INFQ,down,medium,2026-12-29T15:07:34Z,9.6200,6.0,4.0,4,open,,,,738.0000,,,"INFQ up 5.42% today despite 5-day decline and 20-day surge suggesting mean-reversion; no catalyst visible, stretched move likely to retrace."
+90aca510,Contrarian,INFQ,down,medium,2026-12-29T15:07:34Z,9.6200,6.0,4.0,4,win,2026-12-29T17:00:00Z,9.0428,6.00,738.0000,735.7200,-0.31,"INFQ up 5.42% today despite 5-day decline and 20-day surge suggesting mean-reversion; no catalyst visible, stretched move likely to retrace."
 ea4f20ae,Random-02,REMX,down,random,2026-12-29T15:07:34Z,48.2500,6.0,4.0,4,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
 3326b620,Random-03,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,8.0,6.0,8,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
 e808ddfb,Random-04,SPY,down,random,2026-12-29T15:07:34Z,738.0000,8.0,5.0,7,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."

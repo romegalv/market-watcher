@@ -102,10 +102,10 @@ c2ae2ad1,Random-07,USAR,up,random,2026-12-28T15:07:32Z,6.5500,6.0,4.0,3,win,2026
 7338b4c7,Contrarian,USAR,down,medium,2026-12-29T15:07:34Z,7.8400,8.0,6.0,3,win,2026-12-29T16:00:00Z,7.2128,8.00,738.0000,736.5800,-0.19,USAR up 12.25% today (2.0x typical) on 50.67% 5-day run with no visible catalyst; classic overextension setup for partial snap-back.
 90aca510,Contrarian,INFQ,down,medium,2026-12-29T15:07:34Z,9.6200,6.0,4.0,4,win,2026-12-29T17:00:00Z,9.0428,6.00,738.0000,735.7200,-0.31,"INFQ up 5.42% today despite 5-day decline and 20-day surge suggesting mean-reversion; no catalyst visible, stretched move likely to retrace."
 ea4f20ae,Random-02,REMX,down,random,2026-12-29T15:07:34Z,48.2500,6.0,4.0,4,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
-3326b620,Random-03,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,8.0,6.0,8,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
+3326b620,Random-03,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,8.0,6.0,8,win,2026-12-29T19:00:00Z,8.8504,8.00,738.0000,734.9250,-0.42,"Random control: coin-flip direction, settings copied from a real call."
 e808ddfb,Random-04,SPY,down,random,2026-12-29T15:07:34Z,738.0000,8.0,5.0,7,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
 b9b63f3c,Random-06,INFQ,up,random,2026-12-29T15:07:34Z,9.6200,10.0,7.0,7,loss,2026-12-29T18:00:00Z,8.9466,-7.00,738.0000,735.9497,-0.28,"Random control: coin-flip direction, settings copied from a real call."
-90022fde,Random-07,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,8.0,5.0,4,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
+90022fde,Random-07,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,8.0,5.0,4,win,2026-12-29T19:00:00Z,8.8504,8.00,738.0000,734.9250,-0.42,"Random control: coin-flip direction, settings copied from a real call."
 e4d07f39,Random-08,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,4.0,2.5,3,win,2026-12-29T16:00:00Z,9.2352,4.00,738.0000,736.5800,-0.19,"Random control: coin-flip direction, settings copied from a real call."
 1b84eac0,Random-09,HOOD,down,random,2026-12-29T15:07:34Z,73.7400,6.0,4.0,8,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
 e394ece0,Random-10,HOOD,down,random,2026-12-29T15:07:34Z,73.7400,12.0,8.0,3,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."

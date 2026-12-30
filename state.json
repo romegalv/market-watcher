@@ -13,36 +13,36 @@
   "seen_tx": {},
   "volatility": {
     "GOOGL": {
-      "avg_abs_move": 2.027718767088997,
-      "computed": "2026-12-29"
+      "avg_abs_move": 2.019640662143036,
+      "computed": "2026-12-30"
     },
     "HOOD": {
-      "avg_abs_move": 3.487994159166516,
-      "computed": "2026-12-29"
+      "avg_abs_move": 3.4193732136982304,
+      "computed": "2026-12-30"
     },
     "INFQ": {
-      "avg_abs_move": 5.693611302740531,
-      "computed": "2026-12-29"
+      "avg_abs_move": 5.490077528982234,
+      "computed": "2026-12-30"
     },
     "MRNA": {
-      "avg_abs_move": 3.4585068464743833,
-      "computed": "2026-12-29"
+      "avg_abs_move": 3.553924323241414,
+      "computed": "2026-12-30"
     },
     "NBIS": {
-      "avg_abs_move": 7.132645325065899,
-      "computed": "2026-12-29"
+      "avg_abs_move": 6.384214914974079,
+      "computed": "2026-12-30"
     },
     "REMX": {
-      "avg_abs_move": 2.4184881706034127,
-      "computed": "2026-12-29"
+      "avg_abs_move": 2.242101592024681,
+      "computed": "2026-12-30"
     },
     "SPY": {
-      "avg_abs_move": 1.1706559952759747,
-      "computed": "2026-12-29"
+      "avg_abs_move": 1.1646029584933577,
+      "computed": "2026-12-30"
     },
     "USAR": {
-      "avg_abs_move": 6.262827642542399,
-      "computed": "2026-12-29"
+      "avg_abs_move": 6.751312346669744,
+      "computed": "2026-12-30"
     }
   }
 }

@@ -82,7 +82,7 @@ d0b326be,Random-10,NVDA,down,random,2026-12-23T15:07:31Z,136.0400,8.0,5.0,10,los
 46e93ad1,Contrarian,INFQ,down,medium,2026-12-24T15:07:37Z,9.5200,6.0,4.0,10,win,2026-12-28T20:30:00Z,8.9488,6.00,739.6100,738.7200,-0.12,20-day explosion of +46.61% on tiny float with today's +4.1% move (0.7x typical) lacking any news; stretched valuation begging for reversion.
 9591d9d7,Random-01,SPY,up,random,2026-12-24T15:07:37Z,739.6100,6.0,4.0,10,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
 96528d0b,Random-02,NBIS,down,random,2026-12-24T15:07:37Z,96.1500,8.0,5.0,10,win,2026-12-30T16:00:00Z,88.4580,8.00,739.6100,731.9000,-1.04,"Random control: coin-flip direction, settings copied from a real call."
-15235036,Random-03,HOOD,down,random,2026-12-24T15:07:37Z,76.5800,8.0,5.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
+15235036,Random-03,HOOD,down,random,2026-12-24T15:07:37Z,76.5800,8.0,5.0,3,win,2026-12-30T16:30:00Z,70.4536,8.00,739.6100,731.6800,-1.07,"Random control: coin-flip direction, settings copied from a real call."
 332454c3,Random-04,NBIS,up,random,2026-12-24T15:07:37Z,96.1500,8.0,5.0,10,loss,2026-12-28T14:30:00Z,91.3425,-5.00,739.6100,735.7850,-0.52,"Random control: coin-flip direction, settings copied from a real call."
 8aa063f0,Random-05,REMX,up,random,2026-12-24T15:07:37Z,46.9700,8.0,5.0,3,open,,,,739.6100,,,"Random control: coin-flip direction, settings copied from a real call."
 ae8d4e12,Random-06,INFQ,up,random,2026-12-24T15:07:37Z,9.5200,8.0,5.0,4,loss,2026-12-28T14:30:00Z,9.0440,-5.00,739.6100,735.7850,-0.52,"Random control: coin-flip direction, settings copied from a real call."

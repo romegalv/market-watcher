@@ -109,3 +109,16 @@ b9b63f3c,Random-06,INFQ,up,random,2026-12-29T15:07:34Z,9.6200,10.0,7.0,7,loss,20
 e4d07f39,Random-08,INFQ,down,random,2026-12-29T15:07:34Z,9.6200,4.0,2.5,3,win,2026-12-29T16:00:00Z,9.2352,4.00,738.0000,736.5800,-0.19,"Random control: coin-flip direction, settings copied from a real call."
 1b84eac0,Random-09,HOOD,down,random,2026-12-29T15:07:34Z,73.7400,6.0,4.0,8,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
 e394ece0,Random-10,HOOD,down,random,2026-12-29T15:07:34Z,73.7400,12.0,8.0,3,open,,,,738.0000,,,"Random control: coin-flip direction, settings copied from a real call."
+119cba25,News,LOCL,down,high,2026-12-30T15:07:36Z,0.3400,15.0,8.0,10,open,,,,735.8100,,,"8-K filing reports delisting notice or listing rule failure (score 92) - stock already down 41.5% in 5d and 57.8% in 20d, suggesting market is pricing in distress; delisting typically accelerates decl"
+d11e4b48,Contrarian,MRNA,down,medium,2026-12-30T15:07:36Z,260.8800,3.5,2.5,8,open,,,,735.8100,,,MRNA up 4.64% over 5 days (1.2x typical day) with no identifiable catalyst; stretched relative to recent patterns and ripe for partial snap-back before earnings in 32 days.
+80a47500,Contrarian,USAR,up,medium,2026-12-30T15:07:36Z,6.6800,4.0,3.0,5,open,,,,735.8100,,,"USAR down 6.89% today (1.0x typical day) after +19.8% 5-day surge; classic overextension setting up for bounce, though high-volatility stock warrants caution."
+c1bb65b6,Filings,LOCL,down,rule,2026-12-30T15:07:36Z,0.3400,8.0,5.0,5,open,,,,735.8100,,,Filing scored 92: 8-K - Local Bounti Corporation/DE (0001840780) (Filer)  Item 3.01 (NOTICE OF DELISTING or failure to satisfy listing rule); Item 5.02 (departure or el
+3050e748,Random-01,REMX,down,random,2026-12-30T15:07:36Z,47.9700,8.0,4.0,5,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+1cf2bbc9,Random-02,LOCL,up,random,2026-12-30T15:07:36Z,0.3400,8.0,5.0,3,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+9aa47a0d,Random-03,NBIS,down,random,2026-12-30T15:07:36Z,91.2500,5.0,3.0,4,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+7d01c14d,Random-05,INFQ,up,random,2026-12-30T15:07:36Z,9.1400,6.0,4.0,3,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+7b3d47ad,Random-06,INFQ,down,random,2026-12-30T15:07:36Z,9.1400,8.0,5.0,10,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+60c55520,Random-07,HOOD,up,random,2026-12-30T15:07:36Z,71.9200,6.0,4.0,4,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+a7adccba,Random-08,LOCL,down,random,2026-12-30T15:07:36Z,0.3400,6.0,4.0,8,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+444dbbf2,Random-09,USAR,down,random,2026-12-30T15:07:36Z,6.6800,7.0,5.0,3,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
+526227dc,Random-10,MRNA,down,random,2026-12-30T15:07:36Z,260.8800,3.5,2.5,8,open,,,,735.8100,,,"Random control: coin-flip direction, settings copied from a real call."
